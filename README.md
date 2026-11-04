@@ -149,7 +149,7 @@ release. The version is `TAKEAWALK_VERSION` in `plugin\src\takeawalk.cpp`.
 | `plugin\release` | Installer and notes that go into the release zip. |
 | `plugin\sounds` | Footstep recordings. |
 | `tools` | Scripts used to study the game: signature scanner, archive reader, skeleton reader, scripted input for testing. |
-| `docs` | [RESEARCH.md](docs/RESEARCH.md): what was learned about the game and how each feature works. [PLAN.md](docs/PLAN.md): phases and what comes next. |
+| `docs` | [RESEARCH.md](docs/RESEARCH.md): what was learned about the game and how each feature works. [PLAN.md](docs/PLAN.md): phases and what comes next. [THIRD_PERSON.md](docs/THIRD_PERSON.md): the plan for third person. |
 | repo root (`manifest.sii`, `def`) | A small data mod from the first experiment, which widens photo mode's range. The plugin does not need it. |
 
 ## Credits

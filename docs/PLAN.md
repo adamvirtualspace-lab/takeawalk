@@ -78,6 +78,11 @@ Risks:
 
 Depends on phase 2.2-2.4. See RESEARCH.md section 4b.
 
+**The current plan for this phase is [THIRD_PERSON.md](THIRD_PERSON.md)** (2026-10-11),
+written after the driver's figure and the game's character files were studied. It
+replaces the table below where they differ: the spike is now "walk the existing
+driver figure around", not a search in a disassembler.
+
 | Milestone | Content |
 |---|---|
 | 2b.1 Spike | In a disassembler, find how the engine instantiates a mover / animated model actor. Go/no-go for the whole phase |
